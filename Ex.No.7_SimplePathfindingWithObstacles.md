@@ -1,6 +1,6 @@
 # Ex.No: 7  Implementation of Simple Pathfinding with Obstacles
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE:03/11/2026                                                                            
+### REGISTER NUMBER : 212224240020
 ### AIM: 
 To write a program to pathfinding using AI navigation 
 ### Algorithm:
@@ -79,6 +79,13 @@ For smooth movement(optional)  -> use
 float movement = Mathf.PingPong(Time.time * moveSpeed, moveDistance) - moveDistance / 2;
 transform.position = startPos + new Vector3(movement, 0, 0);
 ### Output:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/014cfd0b-9d1c-4b2c-b0cc-b23d77e30e89" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b9dbeb0b-9b52-40d4-9422-10b5c8602dcf" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b2f16d94-2bf7-460e-a143-0ef80af0e21a" />
+
+
 
 
 
